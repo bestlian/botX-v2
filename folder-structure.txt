@@ -1,0 +1,39 @@
+botX/
+│
+├── config/
+│   ├── settings.py
+│   └── secrets.env
+│
+├── data/
+│   ├── history/
+│   └── streams/
+│
+├── indicators/
+│   ├── ema.py
+│   ├── zscore.py
+│   ├── momentum.py
+│   ├── atr.py
+│   ├── vwap.py
+│   ├── correlation.py
+│
+├── strategies/
+│   ├── pure_quant.py
+│   ├── stat_arb.py
+│   └── ml_predictor.py
+│
+├── engine/
+│   ├── market_data.py          ← versi multi-pair
+│   ├── strategy_manager.py     ← versi multi-pair
+│   ├── risk_manager.py
+│   └── executor.py
+│
+├── utils/
+│   ├── logger.py
+│   ├── helper.py
+│   └── math_tools.py
+│
+├── backtest/
+│   ├── backtester.py
+│   └── metrics.py
+│
+└── main.py
